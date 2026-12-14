@@ -1,0 +1,40 @@
+services:
+  - type: web
+    name: telegram-publisher-bot
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: BOT_USERNAME
+        sync: false
+      - key: ADMIN_IDS
+        sync: false
+      - key: PUBLIC_CHANNEL_ID
+        sync: false
+      - key: PUBLIC_CHANNEL_URL
+        sync: false
+      - key: STORAGE_CHANNEL_ID
+        sync: false
+      - key: MPESA_ENV
+        value: sandbox
+      - key: MPESA_CONSUMER_KEY
+        sync: false
+      - key: MPESA_CONSUMER_SECRET
+        sync: false
+      - key: MPESA_SHORTCODE
+        sync: false
+      - key: MPESA_PASSKEY
+        sync: false
+      - key: CALLBACK_BASE_URL
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: ITEM_CURRENCY
+        value: KES
+      - key: LOG_LEVEL
+        value: INFO
