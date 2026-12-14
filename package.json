@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "build": "python3 -m compileall -q ."
+  },
+  "dependencies": {
+    "@neon/config": "^1.14.20",
+    "@neon/env": "^2.1.23"
+  }
+}

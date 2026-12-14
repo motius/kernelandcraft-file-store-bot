@@ -1,8 +1,13 @@
 .env
 .venv/
+node_modules/
+.agents/
+skills-lock.json
 __pycache__/
 *.py[cod]
 *.db
 *.sqlite3
 .pytest_cache/
 .DS_Store
+.neon
+node_modules/

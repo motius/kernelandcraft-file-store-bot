@@ -6,6 +6,10 @@ import os
 from contextlib import suppress
 from typing import Any
 
+from dotenv import load_dotenv
+
+load_dotenv()
+
 import uvicorn
 from aiogram import Bot, Dispatcher
 from aiogram.client.default import DefaultBotProperties
